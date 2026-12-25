@@ -7,21 +7,18 @@ https://drive.google.com/file/d/1RWLygOH1yX1_sVC7pc2cP-V-HKMszRAE/
 <h3>Code Protections Unity:</h3>
 https://drive.google.com/file/d/1kG-pJlUNAvGdBVVD_fYj71d0Nh-VB6zI/
 
-<h3>FireFox Portable:</h3>
-https://gamemonetize.fun/firefox-portable-60-0-1.exe
-
 # SDK links and Templates
 <h3>HTML SDK:</h3>
-https://drive.google.com/file/d/13l-YeEqS733TK48aQR193BCDe9-4fS2V/
+https://github.com/MonetizeGame/GameMonetize.com-SDK#step-1
 
-<h3>Construct 2 SDK:</h3>
+<h3>Construct 2 SDK (legacy, Construct 2 is retired):</h3>
 https://drive.google.com/file/d/13l-YeEqS733TK48aQR193BCDe9-4fS2V/
 
 <h3>Construct 3 SDK (v2):</h3>
 https://drive.google.com/file/d/1qwhm5drPwjzdWMc01qH-NQzTJmINGudG/
 
-<h3>Unity SDK:</h3>
-https://drive.google.com/file/d/13l-YeEqS733TK48aQR193BCDe9-4fS2V/
+<h3>Unity SDK (v6):</h3>
+https://drive.google.com/file/d/1bUobjZohH6CusVFwnHmNbYeZJiIjLMai/
 
-<h3>All Platforms 3D SDK:</h3>
-https://drive.google.com/file/d/13l-YeEqS733TK48aQR193BCDe9-4fS2V/
+<h3>All other platforms (HTML5 SDK, works in any web engine):</h3>
+https://github.com/MonetizeGame/GameMonetize.com-SDK#step-1
