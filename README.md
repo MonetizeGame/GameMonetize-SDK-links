@@ -22,3 +22,9 @@ https://drive.google.com/file/d/1bUobjZohH6CusVFwnHmNbYeZJiIjLMai/
 
 <h3>All other platforms (HTML5 SDK, works in any web engine):</h3>
 https://github.com/MonetizeGame/GameMonetize.com-SDK#step-1
+
+<h3>Rewarded ads (HTML5 SDK):</h3>
+https://github.com/MonetizeGame/GameMonetize.com-SDK#step-2b-optional-rewarded-ads
+
+<h3>npm package and Phaser 3 plugin:</h3>
+https://github.com/MonetizeGame/gamemonetize-sdk
