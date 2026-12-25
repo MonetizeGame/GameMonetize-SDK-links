@@ -11,14 +11,14 @@ https://drive.google.com/file/d/1kG-pJlUNAvGdBVVD_fYj71d0Nh-VB6zI/
 <h3>HTML SDK:</h3>
 https://github.com/MonetizeGame/GameMonetize.com-SDK#step-1
 
-<h3>Construct 2 SDK (legacy, Construct 2 is retired):</h3>
-https://drive.google.com/file/d/13l-YeEqS733TK48aQR193BCDe9-4fS2V/
+<h3>Construct 2 SDK 1.1 (legacy, Construct 2 is retired):</h3>
+https://github.com/MonetizeGame/GameMonetize.com-SDK-Construct2/releases/latest
 
-<h3>Construct 3 SDK (v2):</h3>
-https://drive.google.com/file/d/1qwhm5drPwjzdWMc01qH-NQzTJmINGudG/
+<h3>Construct 3 SDK 2.1.0 (with rewarded ads):</h3>
+https://github.com/MonetizeGame/GameMonetize.com-SDK-Construct3/releases/latest
 
-<h3>Unity SDK (v6):</h3>
-https://drive.google.com/file/d/1bUobjZohH6CusVFwnHmNbYeZJiIjLMai/
+<h3>Unity SDK v7 (with rewarded ads):</h3>
+https://github.com/MonetizeGame/GameMonetize.com-SDK-Unity3D/releases/latest
 
 <h3>All other platforms (HTML5 SDK, works in any web engine):</h3>
 https://github.com/MonetizeGame/GameMonetize.com-SDK#step-1
